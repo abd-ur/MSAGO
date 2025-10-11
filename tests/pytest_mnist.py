@@ -69,7 +69,7 @@ class MNISTMLP(nn.Module):
 # ======================
 # Training and Evaluation Function
 # ======================
-def train_and_evaluate(optimizer_name, optimizer_class, model, epochs=5):
+def train_and_evaluate(optimizer_name, optimizer_class, model, epochs=20):
     print(f"\n=== Testing {optimizer_name} ===")
     model = model.to(device)
     criterion = nn.CrossEntropyLoss()
